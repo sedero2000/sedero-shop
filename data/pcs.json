@@ -1,0 +1,50 @@
+[
+  {
+    "id": "demo-1",
+    "marque": "HP",
+    "modele": "EliteBook 840 G6",
+    "prix": 285000,
+    "ram": 8,
+    "stockage": 256,
+    "typeStockage": "SSD",
+    "processeur": "Intel Core i5-8365U",
+    "ecran": "14\" Full HD",
+    "etat": "Reconditionné",
+    "description": "PC professionnel HP EliteBook, idéal pour bureautique, télétravail et projets étudiants. Excellente autonomie, clavier rétroéclairé, lecteur d'empreinte digitale.",
+    "images": [],
+    "enStock": true,
+    "createdAt": 1714828800000
+  },
+  {
+    "id": "demo-2",
+    "marque": "Dell",
+    "modele": "Latitude 7490",
+    "prix": 320000,
+    "ram": 16,
+    "stockage": 512,
+    "typeStockage": "SSD",
+    "processeur": "Intel Core i7-8650U",
+    "ecran": "14\" Full HD",
+    "etat": "Reconditionné",
+    "description": "Latitude business, parfait pour multitâche, développement et création. RAM 16 Go pour fluidité maximale.",
+    "images": [],
+    "enStock": true,
+    "createdAt": 1714828700000
+  },
+  {
+    "id": "demo-3",
+    "marque": "Lenovo",
+    "modele": "ThinkPad T480",
+    "prix": 250000,
+    "ram": 8,
+    "stockage": 256,
+    "typeStockage": "SSD",
+    "processeur": "Intel Core i5-8350U",
+    "ecran": "14\" HD",
+    "etat": "Occasion",
+    "description": "Robuste, fiable et endurant. Le ThinkPad T480 est un classique du télétravail.",
+    "images": [],
+    "enStock": true,
+    "createdAt": 1714828600000
+  }
+]
